@@ -39,7 +39,7 @@ public class Requirement {
         return title;
     }
 
-    
+
 
     public List<BusinessRule> getBusinessRules() {
         return List.copyOf(businessRules);
